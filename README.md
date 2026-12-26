@@ -437,6 +437,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
  
 - <img height="12" width="12" src="https://cdn.zapier.com/zapier/images/favicon.ico" alt="Zapier Logo" /> [Zapier](https://zapier.com/mcp) - Connect your AI Agents to 8,000 apps instantly.
 
+- <img height="12" width="12" src="https://botpolis.ai/logo.png" alt="Botpolis Logo" /> [Botpolis](https://botpolis.ai/check) - Zero-key remote MCP endpoint (`https://botpolis.ai/mcp/lite`) and CLI (`feixuefeixuefu/botpolis-skill`) for daily live uptime checks across 105,000+ official MCP servers, 30-rule `SKILL.md` security scanning, and weekly deterministic 24-LLM benchmarks.
+
 <br />
 
 ## 💬 <a name="language"></a>Language & Translation
